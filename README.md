@@ -126,8 +126,8 @@ This project is licensed under the **MIT License**.
 ---
 
 ## 💌 Contact
-**Author:** [Kamal Prajapat](https://github.com/kamal0019)  
-📧 Email: prajapatkamal2106@gmail.com  
+**Author:** [Sourabh Singh Chouhan](https://github.com/sourabhchouhan1)  
+📧 Email: sourabh.chouhan.9048@gmail.com  
 
 
 ---
